@@ -49,7 +49,7 @@
       });
     })();
   </script>
-  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=theme">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=iclr2027-cream2">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌱</text></svg>">
 </head>
 
@@ -105,17 +105,18 @@
           <tr>
             <td style="padding:16px;width:100%;vertical-align:middle">
               <h2 id="news">News</h2>
-              <ul class="news-list" aria-label="Recent news">
-                <li><strong>Nov. 2026:</strong> Honored to receive the OPPO Benfen Scholarship.</li>
-                <li><strong>Oct. 2026:</strong> Our paper <a class="paper-title-blue" href="#gema">GEMA: Generative Memory for Robotic Manipulation</a> has been accepted by CoRL RoboMem! 🎉</li>
-                <li><strong>Oct. 2026:</strong> <a class="paper-title-blue" href="https://steeract.github.io/">STEERACT</a> was selected for a spotlight presentation at CoRL Learn@Deploy! 🎉</li>
-                <li><strong>Sep. 2026:</strong> Became a junior organizer and reviewer for the <a href="https://physworld-org.github.io/physworld.github.io/#organizers">1st Workshop on Physical World AI (PhysWorldAI) at NeurIPS 2026</a>.</li>
-                <li><strong>June 2026:</strong> Joined the Embodied Minds Lab at Harvard, advised by Prof. <a href="https://yilundu.github.io/">Yilun Du</a>, and the Harvard AI and Robotics Lab, advised by Dr. <a href="https://wang.hms.harvard.edu/team/dr-wang/">Mengyu Wang</a>.</li>
-                <li><strong>June–July 2025:</strong> Visiting student at the Institute for Interdisciplinary Information Sciences (IIIS), Tsinghua University.</li>
-                <li><strong>June 2025:</strong> Joined the MVIG-RHOS Lab at Shanghai Jiao Tong University as a research intern, co-advised by Prof. Cewu Lu and Prof. Yonglu Li.</li>
+              <ul class="news-list" aria-label="Recent news" tabindex="0">
+                <li><time datetime="2026-12">Dec. 2026</time> <span>Our paper <a href="#steeract">SteerAct</a> was accepted to <strong class="conference">ICLR 2027</strong>! 🎉</span></li>
+                <li><time datetime="2026-11">Nov. 2026</time> <span>Honored to receive the OPPO Benfen Scholarship.</span></li>
+                <li><time datetime="2026-10">Oct. 2026</time> <span><a href="#gema">GEMA</a> was accepted to <span class="paper-workshop">CoRL RoboMem</span>! 🎉</span></li>
+                <li><time datetime="2026-10">Oct. 2026</time> <span><a href="https://steeract.github.io/">SteerAct</a> was selected for a <span class="spotlight">Spotlight</span> presentation at <span class="paper-workshop">CoRL Learn@Deploy</span>! 🎉</span></li>
+                <li><time datetime="2026-09">Sep. 2026</time> <span>Became a junior organizer and reviewer for the <a href="https://physworld-org.github.io/physworld.github.io/#organizers">1st Workshop on Physical World AI (PhysWorldAI) at NeurIPS 2026</a>.</span></li>
+                <li><time datetime="2026-06">June 2026</time> <span>Joined the Embodied Minds Lab at Harvard, advised by Prof. <a href="https://yilundu.github.io/">Yilun Du</a>, and the Harvard AI and Robotics Lab, advised by Dr. <a href="https://wang.hms.harvard.edu/team/dr-wang/">Mengyu Wang</a>.</span></li>
+                <li><span class="news-date">June–July 2025</span> <span>Visiting student at the Institute for Interdisciplinary Information Sciences (IIIS), Tsinghua University.</span></li>
+                <li><time datetime="2025-06">June 2025</time> <span>Joined the MVIG-RHOS Lab at Shanghai Jiao Tong University as a research intern, co-advised by Prof. Cewu Lu and Prof. Yonglu Li.</span></li>
                 <!-- <li><strong>June 2025:</strong> Teaching Assistant for Principles and Practice of Computer Algorithms at Shanghai Jiao Tong University.</li> -->
                 <!-- <li><strong>Feb. 2025:</strong> Teaching Assistant for Data Structures (Honors) at Shanghai Jiao Tong University.</li> -->
-                <li><strong>Sep. 2023:</strong> Joined the ACM Honors Class at Shanghai Jiao Tong University.</li>
+                <li><time datetime="2023-09">Sep. 2023</time> <span>Joined the ACM Honors Class at Shanghai Jiao Tong University.</span></li>
               </ul>
             </td>
           </tr>
@@ -129,30 +130,46 @@
           </tr>
           <tr>
             <td style="padding:8px 16px;width:100%;vertical-align:middle">
-              <div class="research-entry research-featured">
-                <a class="research-preview" href="assets/gema-method.png" target="_blank" rel="noopener" aria-label="View full-size method diagram">
-                  <img src="assets/gema-method.png" alt="GEMA method overview: historical evidence is transformed into task-specific references for robot control" loading="lazy">
-                </a>
-                <div class="research-details">
-              <span id="gema" class="papertitle paper-title-blue">GEMA: Generative Memory for Robotic Manipulation</span><br>
-              <strong>Zhiyan Li</strong>, Pembe Gizem Ozdil, Ben Zandonati, Ruojin Cai, Hang Le, Tomás Lozano-Pérez, Leslie Pack Kaelbling, Weirui Ye<sup>†</sup>, Yilun Du<sup>†</sup><br>
-              <em>Accepted by CoRL RoboMem</em>
-              &nbsp;·&nbsp; † Equal supervision
+              <div id="steeract" class="research-entry research-featured">
+                <div class="paper-media">
+                  <a class="research-preview" href="assets/steeract-method.png" target="_blank" rel="noopener" aria-label="View full-size SteerAct method diagram">
+                    <img src="assets/steeract-method.png" alt="SteerAct method overview: offline sparse-feature selection and online temporally gated steering" loading="lazy">
+                  </a>
+                </div>
+                <a class="papertitle" href="https://steeract.github.io/">SteerAct: Unlocking Action Models Through Few-Shot Temporal Steering</a>
+                <div class="paper-venues">
+                  <strong class="paper-status conference">ICLR 2027</strong>
+                  <span class="paper-workshop">CoRL Learn@Deploy</span>
+                  <span class="spotlight">Spotlight</span>
+                </div>
+                <div class="paper-authors">
+                  Kaichen Zhou*, <strong>Zhiyan Li*</strong>, Chongkai Gao, Yuhan Wang, Wenlong Huang, Maggie Wang, Fangneng Zhan, Manling Li, Qianqian Wang, Mac Schwager, Zhuang Liu, Li Fei-Fei, Mengyu Wang<sup>†</sup>, Paul Pu Liang<sup>†</sup>
+                  <small>* Equal contribution &nbsp; · &nbsp; † Equal supervision</small>
+                </div>
+                <div class="paper-links">
+                  <a href="https://arxiv.org/pdf/2610.25632">arXiv</a> &nbsp;/&nbsp;
+                  <a href="https://steeract.github.io/">web</a> &nbsp;/&nbsp;
+                  <a href="https://github.com/kaichen-z/SteerAct">code</a>
                 </div>
               </div>
             </td>
           </tr>
           <tr>
             <td style="padding:8px 16px;width:100%;vertical-align:middle">
-              <div class="research-entry research-featured">
-                <a class="research-preview" href="assets/steeract-method.png" target="_blank" rel="noopener" aria-label="View full-size method diagram">
-                  <img src="assets/steeract-method.png" alt="SteerAct method overview: offline sparse-feature selection and online temporally gated steering" loading="lazy">
-                </a>
-                <div class="research-details">
-              <a class="papertitle paper-title-blue" href="https://steeract.github.io/">STEERACT: Unlocking Action Models Through Few-Shot Temporal Steering</a><br>
-              Kaichen Zhou*, <strong>Zhiyan Li*</strong>, Chongkai Gao, Yuhan Wang, Wenlong Huang, Maggie Wang, Fangneng Zhan, Manling Li, Qianqian Wang, Mac Schwager, Zhuang Liu, Li Fei-Fei, Mengyu Wang<sup>†</sup>, Paul Pu Liang<sup>†</sup><br>
-              <em>Accepted by CoRL Learn@Deploy</em> <span class="spotlight-badge">Spotlight</span> &nbsp;·&nbsp; * Equal contribution; † Equal supervision<br>
-              <a href="https://arxiv.org/pdf/2610.25632">arXiv</a> &nbsp;/&nbsp; <a href="https://steeract.github.io/">web</a> &nbsp;/&nbsp; <a href="https://github.com/kaichen-z/SteerAct">code</a>
+              <div id="gema" class="research-entry research-featured">
+                <div class="paper-media">
+                  <a class="research-preview" href="assets/gema-teaser.png" target="_blank" rel="noopener" aria-label="View GEMA Figure 1 at full size">
+                    <img src="assets/gema-teaser.png" alt="GEMA uses the history of colored cubes to guide the robot’s next action. A chart compares simulation success rates with and without GEMA." loading="lazy">
+                  </a>
+                </div>
+                <span class="papertitle paper-title-blue">GEMA: Generative Memory for Robotic Manipulation</span>
+                <div class="paper-venues">
+                  <strong class="paper-status">Under Review</strong>
+                  <span class="paper-workshop">CoRL RoboMem</span>
+                </div>
+                <div class="paper-authors">
+                  <strong>Zhiyan Li</strong>, Pembe Gizem Ozdil, Ben Zandonati, Ruojin Cai, Hang Le, Tomás Lozano-Pérez, Leslie Pack Kaelbling, Weirui Ye<sup>†</sup>, Yilun Du<sup>†</sup>
+                  <small>† Equal supervision</small>
                 </div>
               </div>
             </td>
